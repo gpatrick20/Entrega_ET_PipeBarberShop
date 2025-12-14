@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PipebarbershopApplication<pipebarbershop>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.gpatrick20.pipebarbershop.PipebarbershopApplication",
+            "projectName": "pipebarbershop",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
